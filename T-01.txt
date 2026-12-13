@@ -1,0 +1,8 @@
+T-01: Login Module
+As a member (accountant)
+I want to log in with username and password
+So that I can access my account securely
+
+Acceptance Criteria:
+- Valid username and password opens the dashboard
+- Wrong username or password shows an error message

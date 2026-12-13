@@ -1,0 +1,8 @@
+T-02: Place order Module
+As a customer
+I want to place an order for a service
+So that I can book it online
+
+Acceptance Criteria:
+- Customer can select a service and submit the order
+- A confirmation message is shown after the order is placed
